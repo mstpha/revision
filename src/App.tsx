@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import CourseQuiz from './CourseQuiz';
 import FlutterPortal from './FlutterQuiz';
 
